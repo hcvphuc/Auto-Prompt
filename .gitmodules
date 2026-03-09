@@ -1,0 +1,3 @@
+[submodule "grok-prompter"]
+	path = grok-prompter
+	url = https://github.com/sonicleez/grok.git
